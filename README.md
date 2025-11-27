@@ -11,7 +11,6 @@ This project provides a predictive modeling pipeline for environmental and healt
 - [Features](#features)
 - [Modeling Pipeline](#modeling-pipeline)
 - [Outputs](#outputs)
-- [License](#license)
 
 ---
 
@@ -46,7 +45,7 @@ Other columns such as `description`, `sunriseEpoch`, `sunsetEpoch` are dropped a
 
 ## Installation
 
-```bash
+```
 # Clone the repository
 git clone <repo_url>
 cd <repo_folder>
@@ -58,7 +57,7 @@ venv\Scripts\activate     # Windows
 
 # Install dependencies
 pip install -r requirements.txt
-
+```
 Dependencies include:
 
     pandas
@@ -71,7 +70,7 @@ Dependencies include:
 
     joblib
 
-Usage
+## Usage
 
 Run the main pipeline with:
 
@@ -93,7 +92,7 @@ The script will:
 
     Save models and artifacts.
 
-Features
+## Features
 
     Time-based features: day, weekOfYear, month, dayOfWeek
 
@@ -103,7 +102,7 @@ Features
 
     Modeling options: baseline, regularized, optimized, ensemble
 
-Modeling Pipeline
+## Modeling Pipeline
 
     Data Import & Preparation
 
@@ -143,7 +142,7 @@ Modeling Pipeline
 
         MAPE (Mean Absolute Percentage Error)
 
-Outputs
+## Outputs
 
 All artifacts are saved in the ./artifacts/ folder:
 
@@ -162,3 +161,4 @@ All artifacts are saved in the ./artifacts/ folder:
     Evaluation metrics: metrics.csv
 
     Model comparison: eval_results.csv
+
